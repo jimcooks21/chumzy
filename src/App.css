@@ -213,11 +213,11 @@ button { -webkit-appearance: none; appearance: none; -webkit-text-fill-color: cu
 
 .option-block h3 { font-weight: 700; }
 
-.dish-title { -webkit-text-stroke: 0.2px currentColor; }
+.dish-title { -webkit-text-stroke: 0.4px currentColor; }
 
-.dish-bottom > div > b { -webkit-text-stroke: 0.2px currentColor; }
+.dish-bottom > div > b { -webkit-text-stroke: 0.35px currentColor; }
 
-.menu-heading h2 { font-family: 'Manrope', sans-serif; font-weight: 800; -webkit-text-stroke: 0.25px currentColor; }
+.menu-heading h2 { font-family: 'Manrope', sans-serif; font-weight: 800; -webkit-text-stroke: 0.5px currentColor; }
 
 body { font-weight: 400; font-synthesis: none; }
 .hero h1, .menu-heading h2, .promo-band h2, .detail-info h1, .cart-heading h1 { font-weight: 800; }
