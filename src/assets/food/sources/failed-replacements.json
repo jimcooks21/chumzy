@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Id":  37,
+        "Url":  "https://upload.wikimedia.org/wikipedia/commons/7/75/Amala_and_ewedu_with_gbegiri_soup.jpg",
+        "Error":  "The remote server returned an error: (429) Too Many Requests."
+    },
+    {
+        "Id":  86,
+        "Url":  "https://www.mfumusupermarket.com/uploads/products/1779003955345-qyq7xdm2bsg.jpg",
+        "Error":  "The operation has timed out."
+    }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Party Jollof Rice",
+    "file": "meal-001.jpg",
+    "sourceUrl": "https://www.nairaland.com/attachments/17813844_screenshot202310261812182_jpegefff5dafc1dd0acc16d2552820bb6fd8"
+  },
+  {
+    "id": 2,
+    "name": "Nigerian Fried Rice",
+    "file": "meal-002.jpg",
+    "sourceUrl": "https://i0.wp.com/sisijemimah.wordpress.com/wp-content/uploads/2015/06/image237.jpg?fit=1200%2C1200&ssl=1"
+  },
+  {
+    "id": 3,
+    "name": "Coconut Rice",
+    "file": "meal-003.jpg",
+    "sourceUrl": "https://soulfulkitchenco.com/storage/bmbaywPjDgK8XMTyYHmlzmpW8pUgl2zsONOcx7z5.png"
+  },
+  {
+    "id": 4,
+    "name": "Ofada Rice & Ayamase",
+    "file": "meal-004.jpg",
+    "sourceUrl": "https://images.squarespace-cdn.com/content/v1/614f831e90f08045038b4dae/daf1df0c-6519-4b5f-830f-20f1d88f441a/maxresdefault%2B%286%29.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Native Palm Oil Rice",
+    "file": "meal-005.jpg",
+    "sourceUrl": "https://static.wixstatic.com/media/2e0d98_ba4e205f0ded47bcbeb46256fb90b9c3~mv2.jpg/v1/fill/w_918%2Ch_679%2Cq_90%2Cenc_avif%2Cquality_auto/2e0d98_ba4e205f0ded47bcbeb46256fb90b9c3~mv2.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Banga Rice",
+    "file": "meal-006.jpg",
+    "sourceUrl": "https://img-global.cpcdn.com/recipes/6b65800154b0455a/751x532cq70/how-to-make-banga-rice-recipe-main-photo.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rice & Beans",
+    "file": "meal-007.jpg",
+    "sourceUrl": "https://img-global.cpcdn.com/steps/430ebf701de8ad78/400x400cq80/photo.jpg"
+  },
+  {
+    "id": 8,
+    "name": "White Rice & Stew",
+    "file": "meal-008.jpg",
+    "sourceUrl": "https://chowdeck.com/store/_next/image?q=75&url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2F2024%2F2024-06-21%2Fsy0l9ZZAKGYNZEberdu5a.PNG&w=3840"
+  },
+  {
+    "id": 9,
+    "name": "Rice, Beans & Dodo",
+    "file": "meal-009.jpg",
+    "sourceUrl": "https://img-global.cpcdn.com/recipes/f959ed22cb232a8b/1200x630cq80/photo.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Acha Porridge",
+    "file": "meal-010.jpg",
+    "sourceUrl": "https://ounjealadun.files.wordpress.com/2020/08/20210618_164510_wm.jpg?w=1464"
+  }
+]
