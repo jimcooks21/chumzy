@@ -217,10 +217,12 @@ button { -webkit-appearance: none; appearance: none; -webkit-text-fill-color: cu
 
 .dish-bottom > div > b { -webkit-text-stroke: 0.35px currentColor; }
 
-.menu-heading h2 { font-family: 'Manrope', sans-serif; font-weight: 800; -webkit-text-stroke: 0.5px currentColor; }
+.menu-heading h2 { font-family: 'Manrope', sans-serif; font-weight: bold; -webkit-text-stroke: 0.5px currentColor; }
 
-body { font-weight: 400; font-synthesis: none; }
+body { font-weight: 400; font-synthesis: weight; }
 .hero h1, .menu-heading h2, .promo-band h2, .detail-info h1, .cart-heading h1 { font-weight: 800; }
 .dish-title, .dish-bottom > div > b, .option-block h3, .ingredient-option b, .cart-item-info h3, .meal-details > b, .order-summary h2, .order-summary .summary-total > b { font-weight: 700; }
 .order-summary .summary-total > strong { font-weight: 800; }
 .main-links a, .header-actions button, .category, .size-options button, .ingredient-option { font-weight: 600; }
+
+@media (max-width: 650px) { .menu-search input { font-size: 16px; } }
