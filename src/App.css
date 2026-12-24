@@ -202,3 +202,14 @@ html, body, #root, .site-shell { background-color: var(--page-background); }
 
 .order-summary .summary-total > b { font-size: 14px; }
 .order-summary .summary-total > strong { font-size: 22px; }
+
+body { -webkit-font-smoothing: auto; }
+button, input, select, textarea { font-family: inherit; color: inherit; }
+button { -webkit-appearance: none; appearance: none; -webkit-text-fill-color: currentColor; }
+.dish-title, .option-block h3, .ingredient-option, .size-options button { color: var(--ink); font-weight: 600; }
+.dish-title, .ingredient-option, .size-options button { -webkit-text-fill-color: currentColor; }
+.dish-title { font-weight: 700; }
+.ingredient-option b { color: var(--ink); font-weight: 700; -webkit-text-fill-color: currentColor; }
+.ingredient-option small, .ingredient-option em, .size-options button span { -webkit-text-fill-color: currentColor; }
+
+.option-block h3 { font-weight: 700; }

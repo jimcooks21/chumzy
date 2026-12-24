@@ -191,6 +191,7 @@ function Icon({ name, size = 20 }) {
 function FoodPhoto({ src, fallbackSrc, alt, className = '', priority = false }) {
   const [photoState, setPhotoState] = useState({ src, loaded: false, triedFallback: false, failed: false });
   useEffect(() => setPhotoState({ src, loaded: false, triedFallback: false, failed: false }), [src]);
+
   const handleError = () => setPhotoState(current => {
     if (!current.triedFallback && fallbackSrc && current.src !== fallbackSrc) {
       return { src: fallbackSrc, loaded: false, triedFallback: true, failed: false };
